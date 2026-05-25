@@ -1,0 +1,1 @@
+profiles.yml\n.env\n*.env\ntarget/\ndbt_packages/\nlogs/\n.DS_Store
